@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Project de traitement de manioc/Project de traitement de manioc.vcxproj" />
+</Solution>
